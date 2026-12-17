@@ -1,0 +1,16 @@
+{
+  "name": "JS Calc",
+  "short_name": "JS Calc",
+  "description": "Calculator with units, RPN stack, memory and everyday solvers",
+  "lang": "en",
+  "start_url": "./app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1c1f24",
+  "theme_color": "#1c1f24",
+  "icons": [
+    { "src": "icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
